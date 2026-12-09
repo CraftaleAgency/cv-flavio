@@ -53,7 +53,7 @@
 }
 
 .heading {
-  margin: 5mm 0 2mm;
+  margin: 3.6mm 0 1.8mm;
   padding-bottom: 0.6mm;
   border-bottom: 0.5pt solid var(--rule);
   font-size: 9.6pt;
@@ -80,7 +80,7 @@
 }
 
 .entry {
-  margin-bottom: 3mm;
+  margin-bottom: 2.1mm;
   break-inside: avoid;
 }
 

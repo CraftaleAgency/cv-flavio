@@ -143,7 +143,7 @@ export const cv = {
   skills: [
     {
       group: "AI & LLM",
-      items: ["Agenti AI e multi-agente", "RAG", "Ricerca semantica", "MCP", "LiteLLM", "Langfuse", "Ollama", "llama.cpp"],
+      items: ["Agenti AI e multi-agente", "RAG", "Ricerca semantica", "MCP", "Voice AI", "LiteLLM", "Langfuse", "Ollama", "llama.cpp"],
     },
     {
       group: "Backend",
@@ -153,7 +153,7 @@ export const cv = {
     { group: "Dati", items: ["PostgreSQL", "Supabase", "MySQL", "MongoDB"] },
     {
       group: "DevOps",
-      items: ["Docker", "Dokploy", "CI/CD Azure", "Linux", "Cloudflare Tunnel", "Tailscale", "Prometheus", "Grafana"],
+      items: ["Docker", "Dokploy", "CI/CD Azure", "Linux", "Cloudflare Workers / Tunnel", "Tailscale", "Prometheus", "Grafana"],
     },
     {
       group: "Sicurezza",
@@ -184,6 +184,22 @@ export const cv = {
   ],
 
   projects: [
+    {
+      name: "Segretaria AI per NCC",
+      context: "Craftale · noleggio con conducente, Roma",
+      period: "12/2026 – presente",
+      text: "Segretaria AI in produzione che prenota corse via WhatsApp e al telefono: Claude chiama strumenti tipizzati, prezzi e disponibilità li decide il codice.",
+      bullets: [
+        {
+          lead: "Stack",
+          text: "Cloudflare Workers e Durable Objects per WhatsApp; telefono self-hosted con Asterisk (ARI, AudioSocket), whisper.cpp su GPU Intel (Vulkan) e Piper TTS. Trascrizione da 10 s a 2 s, turni di 2-3 s con risposte deterministiche senza LLM.",
+        },
+        {
+          lead: "Esercizio",
+          text: "tetti di spesa per numero, accesso solo via Tailscale, heartbeat e diagnostica su WhatsApp; 60 chiamate simulate end-to-end.",
+        },
+      ],
+    },
     {
       name: "TrustLayer",
       href: "https://taikai.network/napulETH/hackathons/ctrl-shift-2026/projects/cmqdqk34n00g4y8owt00ox1qw/idea",
@@ -226,7 +242,6 @@ export const cv = {
           lead: "ENS e Arc",
           text: "parametri della strategia impegnati come hash keccak256 su record ENS con statistiche live; contratto Solidity su Arc Testnet per mercati di previsione regolati in USDC.",
         },
-        { lead: "Stack", text: "Next.js 16, React 19, TypeScript, Vercel AI SDK, Privy." },
       ],
     },
     {
@@ -249,20 +264,13 @@ export const cv = {
           lead: "ENS",
           text: "risoluzione ottimistica dei nomi (es. flavio.eth) con caching per ridurre le chiamate on-chain.",
         },
-        { lead: "Frontend", text: "Next.js con Server Actions e SSR." },
       ],
     },
     {
       name: "Transcendence",
       context: "42 Roma",
       period: "09/2025 – 11/2025",
-      text: "Gioco con classifica on-chain trasparente: smart contract Solidity per punteggi e tornei, score univoci tramite hash del nickname, ottimizzazione del gas; test e deploy con Foundry e Alchemy RPC.",
-    },
-    {
-      name: "Welfare Is On",
-      context: "Challenge Leonardo × 42 Roma",
-      period: "05/2024 – 07/2024",
-      text: "Web app sviluppata in team per i dipendenti Leonardo, per consultare servizi e convenzioni aziendali. Responsabile di UI/UX e logiche front-end.",
+      text: "Gioco con classifica on-chain: smart contract Solidity per punteggi e tornei, ottimizzati nel gas e testati con Foundry.",
     },
   ] satisfies Project[],
 
