@@ -29,7 +29,7 @@ const rows = [];
 for (const [name, route] of templates) {
   const pdf = join(dir, `${name}.pdf`);
   execFileSync("node", ["scripts/pdf.mjs", pdf, route], { stdio: "ignore" });
-  const text = norm(execFileSync("pdftotext", [pdf, "-"]).toString());
+  const text = norm(execFileSync("pdftotext", ["-enc", "UTF-8", pdf, "-"]).toString());
 
   const missing = required.filter((r) => !text.includes(norm(r)));
 

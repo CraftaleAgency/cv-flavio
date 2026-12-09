@@ -19,11 +19,11 @@ Tutti i template sono in 2 pagine, a colonna singola (tranne Terminal) e con tes
 npm install
 npm run dev          # http://localhost:3000
 npm run pdf          # build + PDF del template principale
-node scripts/pdf.mjs out.pdf /latex   # PDF di un template specifico (dopo `npm run build`)
+node scripts/pdf.mjs out.pdf latex    # PDF di un template specifico (dopo `npm run build`)
 npm run ats          # build + controllo ATS su tutti i template
 ```
 
-`npm run pdf` e `scripts/pdf.mjs` usano Chrome headless: imposta `CHROME_PATH` se non è in `/Applications/Google Chrome.app`.
+`npm run pdf` e `scripts/pdf.mjs` usano Chrome headless (macOS, Windows, Linux; su Windows anche Edge): imposta `CHROME_PATH` se non lo trova. Il template si indica con o senza `/` iniziale.
 
 ## Controllo ATS
 
